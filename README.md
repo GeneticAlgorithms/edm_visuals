@@ -1,21 +1,14 @@
-# Genetic Algorithms EDM Visualizer
+# sf_nox visuals
 
-Fullscreen audio-reactive Three.js visualizer featuring dragon + Perlin orbs, bloom, particles, and interactive camera/object controls.
 
-## 1) Prerequisites
+## Open the project folder
 
-- macOS, Linux, or Windows
-- A modern browser (Chrome recommended)
-- One of:
-  - Python 3 (for built-in local server), or
-  - Node.js (optional alternative)
-
-## 2) Open the project folder
+eg.
 
 From terminal:
 
 ```bash
-cd "/Users/alex1602e19/Desktop/ML/genetic_algorithms_edm"
+cd "/Users/<you>/Desktop/genetic_algorithms_edm"
 ```
 
 ## 3) Start a local server
